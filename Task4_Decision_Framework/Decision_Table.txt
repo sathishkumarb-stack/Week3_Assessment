@@ -1,0 +1,25 @@
+# Task 4 – Decision Framework
+
+## Decision Table for 5 Business Problems
+
+| Problem | Input Type | Output Type | Constraints (Latency, Cost, Explainability) | Tool Choice |
+|---|---|---|---|---|
+| GST calculation on invoices | Invoice amount, GST percentage | GST amount and final invoice total | Fast response, low cost, 100% accuracy, easy to explain | Python Rule |
+| Current leave balance of an employee | Employee ID, leave records, approved leave details | Available leave balance | Fast response, low cost, accurate records, explainable calculation | SQL + Python Rule |
+| Ranking resumes for a role | Resume documents, job description, required skills | Ranked list of suitable candidates | Moderate latency, reasonable cost, explainable ranking, fair evaluation | ML Model + Human Review |
+| Answering questions from a 60-page contract | Contract PDF, user question | Answer with relevant clause and page reference | Moderate latency, controlled cost, high accuracy, source-based explanation | RAG + LLM |
+| Forecasting next month's sales | Historical sales, dates, product and seasonal data | Predicted sales for next month | Moderate latency, reasonable cost, explainable forecast | ML Model |
+
+## Human Review and AI Restrictions
+
+| Problem | Human Review Required? | Where AI Should NOT Be Used |
+|---|---|---|
+| GST calculation | Review exceptions and tax-rule changes | Do not use an LLM to calculate GST amounts |
+| Leave balance | HR review for disputes or unusual adjustments | Do not let AI invent or modify leave records |
+| Resume ranking | Yes, recruiter must review shortlisted candidates | Do not allow AI to make final hiring or rejection decisions |
+| Contract Q&A | Yes, legal expert must verify important answers | Do not use AI as the final legal decision-maker |
+| Sales forecasting | Manager reviews forecasts before business decisions | Do not rely only on AI for major financial decisions |
+
+## Summary
+
+Different business problems require different tools. Rule-based systems are best for fixed calculations, SQL is suitable for retrieving structured records, ML models are useful for prediction and ranking, and RAG with an LLM is suitable for answering questions from long documents. Human review is important for high-impact decisions.

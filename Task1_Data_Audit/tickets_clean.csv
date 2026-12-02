@@ -1,0 +1,44 @@
+text,category
+Payment failed during checkout,Billing
+I was charged twice for my order,Billing
+Need refund for cancelled order,Billing
+Invoice amount is incorrect,Billing
+My subscription payment failed,Billing
+Please explain my latest bill,Billing
+Refund not received yet,Billing
+Unexpected extra charge on card,Billing
+Unable to download invoice,Billing
+Payment deducted but order failed,Billing
+My bill shows wrong tax amount,Billing
+Need billing history,Billing
+Charged twice for my order,Billing
+BILLING ISSUE WITH PAYMENT,Billing
+payment failed during checkout,Billing
+Application crashes when opening,Technical
+Website is loading very slowly,Technical
+Unable to connect to the server,Technical
+Getting error code 500,Technical
+App stops working after update,Technical
+Page is not loading properly,Technical
+Unable to upload my document,Technical
+Internet connection error in app,Technical
+Software installation failed,Technical
+Screen freezes during login,Technical
+Server connection keeps dropping,Technical
+Technical error while saving data,Technical
+application crashes when opening,Technical
+TECHNICAL ERROR IN WEBSITE,Technical
+I forgot my account password,Account
+Please update my registered email,Account
+My account has been locked,Account
+Unable to reset my password,Account
+Want to change my phone number,Account
+Cannot access my profile,Account
+Please delete my account,Account
+Need help with account verification,Account
+My username is not working,Account
+Account login is blocked,Account
+Forgot password for my account,Account
+Need to update profile details,Account
+MY ACCOUNT HAS BEEN LOCKED,Account
+Account verification failed,Account

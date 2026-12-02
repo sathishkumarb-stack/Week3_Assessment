@@ -1,0 +1,67 @@
+# Technical Proposal – Contract Question Answering System
+
+## 1. Problem
+
+Employees and legal teams need to find important information from long contracts. Manually reading a 60-page contract takes time and may cause important clauses to be missed.
+
+## 2. Recommended Approach
+
+I recommend using **Retrieval-Augmented Generation (RAG) with an LLM**.
+
+The system will:
+- Accept a 60-page contract in PDF format.
+- Extract text from the document.
+- Split the text into smaller chunks.
+- Convert chunks into embeddings and store them in a vector database.
+- Retrieve the most relevant chunks when a user asks a question.
+- Use an LLM to generate an answer based only on the retrieved contract content.
+- Display the answer with page numbers and relevant clause references.
+
+If the answer is not available in the contract, the system should say "Information not found in the provided contract."
+
+## 3. Data Requirements
+
+- Contract documents in searchable PDF format.
+- Extracted contract text with page numbers.
+- Document chunks and their embeddings.
+- User questions related to contract clauses.
+- A set of verified question-and-answer pairs for testing.
+
+## 4. Evaluation Metric and Target
+
+- **Answer accuracy:** At least 90% on a verified test set of contract questions.
+- **Citation accuracy:** At least 95% of answers should point to the correct page or clause.
+- **Response time:** Target under 10 seconds per question under normal conditions.
+
+## 5. Estimated Build Time
+
+| Activity | Estimated Time |
+|---|---:|
+| PDF text extraction | 1 day |
+| Text chunking and embeddings | 1 day |
+| Vector database setup | 1 day |
+| RAG and LLM integration | 2 days |
+| Testing and evaluation | 2 days |
+| **Total** | **7 working days** |
+
+## 6. Key Trade-offs
+
+**Advantages:**
+- Faster than manually searching a long contract.
+- Provides answers with page and clause references.
+- Reduces the chance of missing relevant information.
+- Can handle natural-language questions.
+
+**Limitations:**
+- Poor-quality scanned PDFs may need OCR.
+- Incorrect retrieval can produce incomplete answers.
+- LLM responses may still contain errors.
+- API usage may create additional costs.
+
+## 7. Human Review
+
+A legal professional must verify answers before using them for important legal or business decisions. The system should not replace legal advice or make final legal decisions.
+
+## Conclusion
+
+A RAG-based contract Q&A system is a suitable solution because it retrieves relevant information from the actual contract and generates answers with references. It saves time while keeping answers traceable to the source document.

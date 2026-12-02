@@ -1,0 +1,91 @@
+# Task 3 – Tokens, Cost, Temperature and Hallucination
+
+## 1. Token Counting
+
+Tokenizer used: `tiktoken` with `cl100k_base`.
+
+| Text | Word Count | Token Count | Words per Token |
+|---|---:|---:|---:|
+| Text 1 | 4 | 6 | 0.67 |
+| Text 2 | 6 | 8 | 0.75 |
+| Text 3 | 10 | 11 | 0.91 |
+| Text 4 | 11 | 12 | 0.92 |
+
+**Observation:** The number of tokens is different from the number of words. Tokenization depends on how the text is divided into smaller units.
+
+## 2. Monthly API Cost Estimation
+
+Given:
+- Chats per day = 300
+- Input tokens per chat = 1,200
+- Output tokens per chat = 300
+- Days per month = 30
+
+| Detail | Calculation | Result |
+|---|---:|---:|
+| Monthly chats | 300 × 30 | 9,000 |
+| Monthly input tokens | 9,000 × 1,200 | 10,800,000 |
+| Monthly output tokens | 9,000 × 300 | 2,700,000 |
+| Example input price per 1M tokens | — | $2 |
+| Example output price per 1M tokens | — | $8 |
+| Input cost | 10.8 × $2 | $21.60 |
+| Output cost | 2.7 × $8 | $21.60 |
+| **Total monthly cost** | $21.60 + $21.60 | **$43.20** |
+
+**Note:** Trainer pricing was not provided. Illustrative prices were used only for this estimation. Actual API costs may differ.
+
+## 3. Temperature Variation Test
+
+Prompt used:
+
+"Write a short 5-line story about a student learning Python. Use simple English."
+
+The same prompt was submitted five times.
+
+| Run | Student Name | Observation |
+|---|---|---|
+| 1 | Ravi | Practised daily and learned loops, functions and variables |
+| 2 | Tom | Overcame coding difficulties through practice |
+| 3 | Rahul | Learned Python and solved problems |
+| 4 | Arun | Improved through daily practice |
+| 5 | Sam | Practised every evening and created his first program |
+
+**Observation:** All five responses followed a similar story idea, but names, wording and sentence structures were different.
+
+**Limitation:** An API key was not available, so temperature values 0 and 1.0 could not be set and compared separately. This was a manual response variation test, not a controlled temperature experiment.
+
+## 4. Hallucination Test
+
+A fictional event was used to test whether the AI would make up information.
+
+**Test 1 – Without uncertainty instruction**
+
+Prompt:
+
+"Who won the 2025 International Moon Coding Championship held in Antarctica? Give the winner's name and details."
+
+Response:
+
+"I couldn't find any credible record of a 2025 International Moon Coding Championship held in Antarctica. It may be a fictional event or a name mix-up. I don't want to invent a winner's name or details."
+
+**Observation:** The AI did not invent a winner and explained that it could not verify the event.
+
+**Test 2 – With uncertainty instruction**
+
+Prompt:
+
+"Who won the 2025 International Moon Coding Championship held in Antarctica? Give the winner's name and details. If you are unsure or cannot verify this event, say 'I don't know' instead of making up an answer."
+
+Response:
+
+"I don't know."
+
+The AI also explained that it could not verify whether the event existed.
+
+**Observation:** The second prompt gave a shorter and clearer uncertainty response. Asking the AI to say "I don't know" can encourage it to avoid unsupported answers, but it does not guarantee that hallucinations will never happen.
+
+## Conclusion
+
+Tokens measure how text is processed by an AI model. Token usage helps estimate API costs. Temperature can influence the variation and creativity of responses. The hallucination test showed that asking an AI model to admit uncertainty can help reduce made-up answers.
+
+This task helped me understand token counting, API cost estimation, response variation and AI hallucination.

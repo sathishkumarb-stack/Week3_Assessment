@@ -1,0 +1,53 @@
+# 3-Minute Presentation – Contract Q&A System
+
+Good morning everyone.
+
+Today, I am going to present my technical proposal for a Contract Question Answering System.
+
+**Problem:**
+
+A 60-page contract contains a lot of important information. Employees and legal teams may spend a lot of time searching for specific clauses. Manual searching can also lead to missing important details.
+
+**Recommended Approach:**
+
+My recommended solution is Retrieval-Augmented Generation, also called RAG, with a Large Language Model.
+
+First, the system extracts text from the PDF contract. Next, it splits the text into smaller chunks and creates embeddings. These embeddings are stored in a vector database.
+
+When a user asks a question, the system retrieves the most relevant contract sections. The LLM then generates an answer using those sections and provides the relevant page numbers and clause references.
+
+If the information is not available, the system should clearly say that it was not found in the contract.
+
+**Data Requirements:**
+
+We need the contract PDF, extracted text, document chunks, embeddings and verified question-and-answer examples for testing.
+
+**Evaluation:**
+
+My target is at least 90% answer accuracy and 95% citation accuracy. The target response time is under 10 seconds under normal conditions.
+
+**Build Time:**
+
+I estimate seven working days to build and test the system.
+
+**Key Trade-offs:**
+
+The main advantages are faster document searching, source-based answers and reduced manual effort.
+
+The limitations are PDF extraction errors, incorrect retrieval and additional API costs.
+
+A legal professional must review important answers before making decisions.
+
+**Conclusion:**
+
+RAG is a suitable approach because it connects AI-generated answers to the actual contract content and provides references.
+
+Thank you.
+
+## Expected Question: Why not just ask ChatGPT?
+
+ChatGPT can answer general questions, but it may not always know the contents of our private 60-page contract. It may also generate unsupported information.
+
+A RAG system retrieves relevant information directly from the provided contract and gives page references. This makes answers easier to verify and more suitable for business use.
+
+Thank you.

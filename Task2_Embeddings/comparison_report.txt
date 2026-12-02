@@ -1,0 +1,50 @@
+TASK 2: EMBEDDINGS AND SEMANTIC SEARCH
+
+1. Objective
+To compare keyword search and semantic search using 12 HR, IT,
+and Payroll FAQ questions.
+
+2. Tools Used
+- Python 3.12
+- Sentence Transformers
+- NumPy
+- Model: all-MiniLM-L6-v2
+
+3. Comparison Table
+
+Query: I cannot log in
+Keyword: What should I do if I cannot log in?
+Semantic: What should I do if I cannot log in?
+
+Query: when is salary credited
+Keyword: When is the monthly salary credited?
+Semantic: When is the monthly salary credited?
+
+Query: work from home rules
+Keyword: What are the work from home rules?
+Semantic: What are the work from home rules?
+
+Query: I am unable to access the company portal
+Keyword: How do I connect to the company VPN?
+Semantic: How can I reset my company login password?
+
+Query: What date do employees receive their pay?
+Keyword: What should I do if I cannot log in?
+Semantic: When is the monthly salary credited?
+
+4. Two Semantic Search Examples
+
+Example 1:
+The query about accessing the company portal uses different
+words from the FAQ. Semantic search identifies a related
+login-password FAQ.
+
+Example 2:
+The query about the date employees receive their pay does
+not use the exact phrase "salary credited". Semantic search
+finds the correct salary-credit FAQ.
+
+5. Conclusion
+Semantic search understands the meaning of a query and can
+find relevant FAQs even when exact keywords are not present.
+Keyword search mainly depends on matching words.

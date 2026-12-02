@@ -1,0 +1,43 @@
+TEMPERATURE VARIATION TEST
+
+Prompt:
+Write a short 5-line story about a student learning Python. Use simple English.
+
+Response 1:
+(Ravi was a student who wanted to learn Python.
+Every day, he practised writing simple code.
+At first, he made many mistakes but never gave up.
+Slowly, he learned loops, functions, and variables.
+Finally, he created his first Python project and felt proud!)
+
+Response 2:
+(Tom was a student who wanted to learn Python.
+He started practising Python every day.
+At first, coding was difficult for him.
+With hard work, he learned to write programs.
+Finally, he became happy and created his first Python project!)
+
+Response 3:
+(Rahul was a student who wanted to learn Python.
+He started learning Python from his computer.
+Every day, he practised writing simple programs.
+Slowly, he learned coding and solved problems.
+Finally, he created his own project and felt proud!)
+
+Response 4:
+(Arun wanted to become a good programmer.
+He started learning Python every day.
+At first, he found coding difficult.
+He practised daily and learned new things.
+Finally, he created his first Python project and felt happy!)
+
+Response 5:
+(Sam was a student who loved computers.
+He started learning Python with great interest.
+He practised coding every evening.
+After many tries, he wrote his first program.
+He felt proud and excited to learn more Python!)
+
+Observation:
+The responses may differ in wording, sentence structure and creativity.
+This is a manual variation test, not a controlled temperature 0 vs 1.0 API test.
